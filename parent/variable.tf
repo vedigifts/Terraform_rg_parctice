@@ -1,0 +1,2 @@
+variable "rgt" {}
+variable "stg" {}
